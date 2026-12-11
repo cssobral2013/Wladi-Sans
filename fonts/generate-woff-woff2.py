@@ -136,7 +136,20 @@ with TTFont(srcPath) as font:
     font.save(woffPath)    
 
       
+srcPath  = './ttf/WladiSans-Thin.ttf'
+woffPath = './web/WladiSans-Thin.woff'
 
+with TTFont(srcPath) as font:
+    font.flavor = 'woff'
+    font.save(woffPath)
+
+
+srcPath  = './ttf/WladiSans-ThinItalic.ttf'
+woffPath = './web/WladiSans-ThinItalic.woff'
+
+with TTFont(srcPath) as font:
+    font.flavor = 'woff'
+    font.save(woffPath)
 
 
 '''Generate WOFF2 from TTF or OTF font.'''
@@ -264,14 +277,28 @@ woff2Path = './web/WladiSans-ExtraBold.woff2'
 
 with TTFont(srcPath) as font:
     font.flavor = 'woff2'
-    font.save(woff2Path)    
+    font.save(woff2Path)
 
-    
+
 srcPath  = './ttf/WladiSans-ExtraBoldItalic.ttf'
 woff2Path = './web/WladiSans-ExtraBoldItalic.woff2'
 
 with TTFont(srcPath) as font:
     font.flavor = 'woff2'
-    font.save(woff2Path)    
+    font.save(woff2Path)
 
+srcPath  = './ttf/WladiSans-Thin.ttf'
+woff2Path = './web/WladiSans-Thin.woff2'
+
+with TTFont(srcPath) as font:
+    font.flavor = 'woff2'
+    font.save(woff2Path)
+
+
+srcPath  = './ttf/WladiSans-ThinItalic.ttf'
+woff2Path = './web/WladiSans-ThinItalic.woff2'
+
+with TTFont(srcPath) as font:
+    font.flavor = 'woff2'
+    font.save(woff2Path)
     
