@@ -1,5 +1,15 @@
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
+    src: url('fonts/web/WladiSans-Thin.woff2') format('woff2'),
+    url('fonts/web/WladiSans-Thin.woff') format('woff'),
+    url('fonts/ttf/WladiSans-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-ExtraLight.woff2') format('woff2'),
         url('fonts/web/WladiSans-ExtraLight.woff') format('woff'),
         url('fonts/ttf/WladiSans-ExtraLight.ttf') format('truetype');
@@ -9,7 +19,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-Light.woff2') format('woff2'),
         url('fonts/web/WladiSans-Light.woff') format('woff'),
         url('fonts/ttf/WladiSans-Light.ttf') format('truetype');
@@ -19,7 +29,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-Regular.woff2') format('woff2'),
         url('fonts/web/WladiSans-Regular.woff') format('woff'),
         url('fonts/ttf/WladiSans-Regular.ttf') format('truetype');
@@ -29,7 +39,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-Medium.woff2') format('woff2'),
         url('fonts/web/WladiSans-Medium.woff') format('woff'),
         url('fonts/ttf/WladiSans-Medium.ttf') format('truetype');
@@ -39,7 +49,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-SemiBold.woff2') format('woff2'),
         url('fonts/web/WladiSans-SemiBold.woff') format('woff'),
         url('fonts/ttf/WladiSans-SemiBold.ttf') format('truetype');
@@ -49,7 +59,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-Bold.woff2') format('woff2'),
         url('fonts/web/WladiSans-Bold.woff') format('woff'),
         url('fonts/ttf/WladiSans-Bold.ttf') format('truetype');
@@ -59,7 +69,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-ExtraBold.woff2') format('woff2'),
         url('fonts/web/WladiSans-ExtraBold.woff') format('woff'),
         url('fonts/ttf/WladiSans-ExtraBold.ttf') format('truetype');
@@ -69,17 +79,17 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
-    src: url('fonts/web/WladiSans-Black.woff2') format('woff2'),
-        url('fonts/web/WladiSans-Black.woff') format('woff'),
-        url('fonts/ttf/WladiSans-Black.ttf') format('truetype');
-    font-weight: 900;
-    font-style: normal;
+    font-family: 'Wladi Sans';
+    src: url('fonts/web/WladiSans-ThinItalic.woff2') format('woff2'),
+    url('fonts/web/WladiSans-ThinItalic.woff') format('woff'),
+    url('fonts/ttf/WladiSans-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-ExtraLightItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-ExtraLightItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-ExtraLightItalic.ttf') format('truetype');
@@ -89,7 +99,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-LightItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-LightItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-LightItalic.ttf') format('truetype');
@@ -99,7 +109,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-Italic.woff2') format('woff2'),
         url('fonts/web/WladiSans-Italic.woff') format('woff'),
         url('fonts/ttf/WladiSans-Italic.ttf') format('truetype');
@@ -109,7 +119,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-MediumItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-MediumItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-MediumItalic.ttf') format('truetype');
@@ -119,7 +129,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-SemiBoldItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-SemiBoldItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-SemiBoldItalic.ttf') format('truetype');
@@ -129,7 +139,7 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-BoldItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-BoldItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-BoldItalic.ttf') format('truetype');
@@ -139,21 +149,11 @@
 }
 
 @font-face {
-    font-family: 'Bertioga Sans';
+    font-family: 'Wladi Sans';
     src: url('fonts/web/WladiSans-ExtraBoldItalic.woff2') format('woff2'),
         url('fonts/web/WladiSans-ExtraBoldItalic.woff') format('woff'),
         url('fonts/ttf/WladiSans-ExtraBoldItalic.ttf') format('truetype');
     font-weight: 800;
-    font-style: italic;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Bertioga Sans';
-    src: url('fonts/web/WladiSans-BlackItalic.woff2') format('woff2'),
-        url('fonts/web/WladiSans-BlackItalic.woff') format('woff'),
-        url('fonts/ttf/WladiSans-BlackItalic.ttf') format('truetype');
-    font-weight: 900;
     font-style: italic;
     font-display: swap;
 }
